@@ -20,3 +20,37 @@ If you want to launch a pico balloon and circumnavigate around the world, follow
 * **Helium**. Do not use hydrogen, helium is expensive but more safe because it's not flammable. 
 * **Fishing Line**.
 * **Very thin & light wire**. For antennas and connections.
+
+### How to Fill The Balloons
+
+**Payload Weight & Free Lift**
+
+Before filling the balloons, you should decide how much helium you need to put in the balloons. After soldering completed, everything attached (panels, capacitors, wire antenna, fishing line, etc.) then measure the weight of the payload. 
+
+Let's assume it's 20 grams. So two of your balloons together should lift at least 25 grams. Why? Because for ascending you need at least 5 grams free lift.
+
+![](https://picoballoonist.files.wordpress.com/2018/10/pico-balloonist-pbf14-weight.jpg?w=640)
+
+But 5 grams free lift is risky if your launch side is surrounded by high trees and there is a strong side wind. So 10 gram free lift is better. This means your balloons should lift 20 + 10 = 30 grams. If you use 2 balloons, every balloon should lift 30 / 2 = 15 grams each.
+
+**Fill the Balloons**
+
+Based on previous calculation, we start to fill a balloon until it lifts 15 grams. To do so, we are going to use a large paper clip (at least 15 grams) to temporarily seal the filling tube of the balloon as follows:
+
+![](https://picoballoonist.files.wordpress.com/2019/07/large-paper-clip-weight.jpg?w=640)
+
+Start to fill the balloon with helium (but not too much), seal with paper clip, than measure the lift, than fill again, than measure the lift and repeat this until you get the target lift. 
+
+![](https://picoballoonist.files.wordpress.com/2019/07/large-paper-clip-attached-to-balloon.jpg?w=640)
+
+In this example my paper clip weighs 15.52 grams, so I fill the balloon until scale displays (15.52-15=) 0.52 grams.
+
+**Seal & Connect Balloons**
+
+After you fill the each balloons to lift 15 grams, seal the tubes permanently using heat sealer. Then trim the lower balloon's top and put it in the neck of the balloon as follows:
+
+![](https://picoballoonist.files.wordpress.com/2019/07/balloon-tab-trim.jpg?w=640) 
+
+If the tab does not fit well into the neck, trim it until it fits without folding. When it's ok, then seal them to connect two balloons to each other as follows:
+
+![](https://picoballoonist.files.wordpress.com/2019/07/balloons-tab-neck-connected.jpgw=640)
