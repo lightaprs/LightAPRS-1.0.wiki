@@ -49,8 +49,8 @@ In this example my paper clip weighs 15.52 grams, so I fill the balloon until sc
 
 After you fill the each balloons to lift 15 grams, seal the tubes permanently using heat sealer. Then trim the lower balloon's top and put it in the neck of the balloon as follows:
 
-![](https://picoballoonist.files.wordpress.com/2019/07/balloon-tab-trim.jpg?w=640) 
+![](https://picoballoonist.files.wordpress.com/2019/07/balloon-tab-trim.jpg?w=640)
 
 If the tab does not fit well into the neck, trim it until it fits without folding. When it's ok, then seal them to connect two balloons to each other as follows:
 
-![](https://picoballoonist.files.wordpress.com/2019/07/balloons-tab-neck-connected.jpgw=640)
+![](https://picoballoonist.files.wordpress.com/2019/07/balloons-tab-neck-connected.jpg?w=640)
