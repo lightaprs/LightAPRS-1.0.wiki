@@ -54,3 +54,7 @@ After you fill the each balloons to lift 15 grams, seal the tubes permanently us
 If the tab does not fit well into the neck, trim it until it fits without folding. When it's ok, then seal them to connect two balloons to each other as follows:
 
 ![](https://picoballoonist.files.wordpress.com/2019/07/balloons-tab-neck-connected.jpg?w=640)
+
+### Pico Balloon Flights by Our Customers
+
+* [Brian N6CVO - 20-Jul-2019](http://www.qrp-labs.com/lightaprs/n6cvo11.html)
