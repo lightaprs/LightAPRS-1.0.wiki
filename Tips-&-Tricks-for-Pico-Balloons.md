@@ -8,10 +8,14 @@ If you want to launch a pico balloon and circumnavigate around the world, follow
 
 ![](https://i0.wp.com/www.hakkican.com/wp-content/uploads/2019/02/LightAPRS-Prototype-LAF2-2.jpg?w=512&ssl=1)
 
-* **36 inch Clear Party Balloons**. They are very cheap, durable and clear so radiation friendly, does not absorb too much heat. Also easy to attach (weld) balloons and seal filling tube with a heat sealer. 
+* **36 inch Clear Party Balloons**. They are very cheap, durable and clear so radiation friendly, does not absorb too much heat. Also easy to attach (weld) balloons and seal filling tube with a heat sealer. But maximum altitude is about 10.000 meters.
  [https://www.aliexpress.com/item/32699218436.html](https://www.aliexpress.com/item/32699218436.html) 
 
 ![](https://picoballoonist.files.wordpress.com/2018/05/pico-balloonist-pbf11-seffaf-balon.jpg?w=640&h=853)
+
+* **SBS-13.** If you are looking for a professional envelope for higher altitudes (up to 14.000 meters) than check out [Scientific Balloons Solutions](https://www.scientificballoonsolutions.com/products/) products. 
+
+![](https://www.scientificballoonsolutions.com/wp-content/uploads/2016/02/sp.jpg)
 
 * **A Heat Sealer**. For welding balloons to each other and seal the filling tubes. [https://www.amazon.com/Flexzion-200mm-Impulse-Sealer-Replacement/dp/B011TS3UWQ](https://www.amazon.com/Flexzion-200mm-Impulse-Sealer-Replacement/dp/B011TS3UWQ)
 
@@ -57,4 +61,6 @@ If the tab does not fit well into the neck, trim it until it fits without foldin
 
 ### Pico Balloon Flights by Our Customers
 
+* [Fred KA6TVU - 20-Aug-2019](http://www.cnsp-inc.com/cnsp-31/) **[(Live Tracking)](https://aprs.fi/#!mt=roadmap&z=13&call=a%2FKA6TVU-11&timerange=604800&tail=604800)**
+* Mark KB0MC - 11-Aug-2019 **[(Live Tracking)](https://aprs.fi/#!mt=roadmap&z=13&call=a%2FKB0MC-8&timerange=604800&tail=604800)**
 * [Brian N6CVO - 20-Jul-2019](http://www.qrp-labs.com/lightaprs/n6cvo11.html)
