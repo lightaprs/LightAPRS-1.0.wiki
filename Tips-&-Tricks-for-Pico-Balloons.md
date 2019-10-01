@@ -62,6 +62,7 @@ If the tab does not fit well into the neck, trim it until it fits without foldin
 ### Pico Balloon Flights by Our Customers
 
 * W8MV - 26-Aug-2019 **[(Live Tracking)](https://aprs.fi/#!mt=roadmap&z=7&call=a%2FW8MV-11&timerange=604800&tail=604800)**
-* [Fred KA6TVU - 20-Aug-2019](http://www.cnsp-inc.com/cnsp-31/) **[(Live Tracking)](https://aprs.fi/#!mt=roadmap&z=13&call=a%2FKA6TVU-11&timerange=604800&tail=604800)**
+* [Fred KA6TVU - 20-Aug-2019](http://www.cnsp-inc.com/cnsp-31/) **[(KA6TVU-11)](https://aprs.fi/#!mt=roadmap&z=13&call=a%2FKA6TVU-11&timerange=604800&tail=604800) and [(KA6TVU-12)](https://aprs.fi/#!mt=roadmap&z=13&call=a%2FKA6TVU-12&timerange=604800&tail=604800)**
+
 * Mark KB0MC - 11-Aug-2019 **[(Live Tracking)](https://aprs.fi/#!mt=roadmap&z=13&call=a%2FKB0MC-8&timerange=604800&tail=604800)**
 * [Brian N6CVO - 20-Jul-2019](http://www.qrp-labs.com/lightaprs/n6cvo11.html)
