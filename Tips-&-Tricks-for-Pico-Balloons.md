@@ -61,6 +61,7 @@ If the tab does not fit well into the neck, trim it until it fits without foldin
 
 ### Pico Balloon Flights by Our Customers
 
+![](http://www.cnsp-inc.com/wp-content/uploads/2019/10/CNSP-33-1.jpg)
 
 * [CNSP-33 - 15-OCT-2019](http://www.cnsp-inc.com/cnsp-33/) **[(Live Tracking)](https://aprs.fi/#!mt=roadmap&z=11&call=a%2FK6RPT-11&timerange=604800&tail=604800)**
 * [Fred KA6TVU - 20-Aug-2019](http://www.cnsp-inc.com/cnsp-31/) **[(KA6TVU-11)](https://aprs.fi/#!mt=roadmap&z=13&call=a%2FKA6TVU-11&timerange=604800&tail=604800) and [(KA6TVU-12)](https://aprs.fi/#!mt=roadmap&z=13&call=a%2FKA6TVU-12&timerange=604800&tail=604800)**
