@@ -21,6 +21,8 @@ If you want to launch a pico balloon and circumnavigate around the world, follow
 
 ![](https://www.scientificballoonsolutions.com/wp-content/uploads/2016/02/sp.jpg)
 
+[![](http://img.youtube.com/vi/0Y5F734GSuE/0.jpg)](http://www.youtube.com/watch?v=0Y5F734GSuE "MDM-3 Assembly, Fill & Launch")
+
 * **A Heat Sealer**. For welding balloons to each other and seal the filling tubes. [https://www.amazon.com/Flexzion-200mm-Impulse-Sealer-Replacement/dp/B011TS3UWQ](https://www.amazon.com/Flexzion-200mm-Impulse-Sealer-Replacement/dp/B011TS3UWQ)
 
 * **A Large Bulldog Binder Paper Clips**. To temporarily seal the tube before heat sealing. [https://www.amazon.com/Coideal-Bulldog-Binder-Drawings-Kitchen/dp/B07DGWY474](https://www.amazon.com/Coideal-Bulldog-Binder-Drawings-Kitchen/dp/B07DGWY474)
