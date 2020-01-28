@@ -19,8 +19,6 @@ If you want to launch a pico balloon and circumnavigate around the world, follow
 
 * **SBS-13.** If you are looking for a professional envelope for higher altitudes (up to 14.000 meters) than check out [Scientific Balloons Solutions](https://www.scientificballoonsolutions.com/products/) products. 
 
-![](https://www.scientificballoonsolutions.com/wp-content/uploads/2016/02/sp.jpg)
-
 [![](http://img.youtube.com/vi/0Y5F734GSuE/0.jpg)](http://www.youtube.com/watch?v=0Y5F734GSuE "MDM-3 Assembly, Fill & Launch")
 
 * **A Heat Sealer**. For welding balloons to each other and seal the filling tubes. [https://www.amazon.com/Flexzion-200mm-Impulse-Sealer-Replacement/dp/B011TS3UWQ](https://www.amazon.com/Flexzion-200mm-Impulse-Sealer-Replacement/dp/B011TS3UWQ)
