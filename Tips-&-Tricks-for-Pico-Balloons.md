@@ -63,8 +63,9 @@ If the tab does not fit well into the neck, trim it until it fits without foldin
 
 ![](https://picoballoonist.files.wordpress.com/2019/07/balloons-tab-neck-connected.jpg?w=640)
 
-### Final Assembly of Payload
+### Solar Panel and Super Caps Connections
 
+![](https://github.com/lightaprs/LightAPRS-1.0/blob/master/images/lightaprs-solar-panel-supercaps-connections.png)
 
 ### Pico Balloon Flights by Our Customers
 
