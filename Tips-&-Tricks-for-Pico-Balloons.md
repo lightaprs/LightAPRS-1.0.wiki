@@ -63,6 +63,9 @@ If the tab does not fit well into the neck, trim it until it fits without foldin
 
 ![](https://picoballoonist.files.wordpress.com/2019/07/balloons-tab-neck-connected.jpg?w=640)
 
+### Final Assembly of Payload
+
+
 ### Pico Balloon Flights by Our Customers
 
 ![](http://www.cnsp-inc.com/wp-content/uploads/2019/10/CNSP-33-1.jpg)
